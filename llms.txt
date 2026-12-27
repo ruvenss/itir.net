@@ -1,0 +1,125 @@
+# Itir Orcun
+
+> A tribute to Itir Orcun (born Ankara, 1955): painter, architect by training and mother, who brought the ancient art of marbling onto canvas with oil colour.
+
+This is the full text of https://itir.net/ for AI agents and search engines. The site is static HTML with schema.org JSON-LD (Person, ImageGallery, VisualArtwork).
+
+## Artist statement
+
+Life is a complex mix of thousands of different pieces. Like each drop of color or stroke of the brush shapes each of us in a different way and sculpts us to who we are, unique personalities. Each of my paintings are unique and unreplicable but all resonate in harmony, as we shall.
+
+## Biography
+
+- 1955: Born in Ankara. Started her first painting training with her grandfather, an architect, who taught her how to hold a pencil, mix colours, and see perspective and dimensions.
+- 1961: First watercolour exhibition at the Turkish American Association, and first press interview. The same year the artist Abidin Elderoglu taught her oil colour and how to hold the brush.
+- 1964: First mixed exhibition, at Sanat Sevenler Derneği, Ankara.
+- METU: Studied at the Faculty of Architecture of Middle East Technical University, graduating in City and Regional Planning. She ran her own planning office and planned cities across Anatolia for more than a decade, while continuing her training with the artist Cihangir Vefa Ozturk.
+- 1993: Devoted herself to marbling, a nearly forgotten ancient art, to bring it a contemporary interpretation.
+- 1996: Forty paintings went on continuous exhibition at the Four Seasons Hotel Istanbul, formerly the Sultan Ahmet Prison.
+- 1997: Artistic Director, until 1999, of the Junior Chamber International art project introducing fine arts to children around the world. It received the Fifth Mottainai Grand Prix at the 1998 JCI World Congress, among projects from over 100 countries. From 1997 to 2005, 22 of her paintings hung in the METU Alumni Society Center.
+- 2011: First solo exhibition in Paris, followed by Brussels in 2012.
+
+## Her story, in her own words
+
+Painting was my most favourite interest in my early childhood and my grandfather, an architect, was a part of it. He was reading me stories, then I was painting the scenes which I have imagined using watercolour. Afterwards we were discussing about its composition and colours. Sometimes, some of them were waiting for me, framed and hung on the walls of my grandparent’s living room. Those surprises were encouraging me to paint more and more and better.
+
+When I was six years old, my paintings were at a collective exhibition at the gallery of Turkish American Association. After that famous Turkish artist Abidin Elderoglu invited me to his studio where I have first met with oil colour. There was a blank canvas in front of the window with paints and brushes nearby. He taught me how hold the brush, how to use mediums for the viscosity of the paint and told me to paint “what I see”. I did, and he invited me again. Next time when I went, the blank canvas was in front of a blank wall and he told me to paint “what I want”. There was a fire at our street a few days ago, a house was burning and flames were sparkling in the dark. I was scared but also very much affected by the motion of colours. That was what I did, I tried to paint the flames moving and scattering around. Not a burning house, just the flames and sparkling light in the dark. When I finished my painting, he asked and I explained. He sat to his chair, watched the painting a while and said: “Throughout your life, when you are painting, don’t listen who says what, listen your heart and do whatever you want.” and I did.
+
+Later on, my grandfather introduced me with my best model, my hand, which I could draw in various positions and explained me how human body represents the proportion and balance in nature. We were talking for hours on end about dimensions, perspective, symmetry and the golden ratio, using his books on paintings of old masters, design and architecture. When I was a teenager I lost him and I have learned that painting is not only the joy of my happiness but also an indispensable relief of my pain.
+
+I have continued to paint. During high school years, I have selected art as my branch. As a result, I drew an enormous amount of plaster casts of antique sculptures and practised various painting techniques but I always turned back to oil colour. It attracted me more, especially for the transition between colours and transparency effects.
+
+Afterwards, for my university education I wanted to follow the footsteps of my grandfather and entered Middle East Technical University, Faculty of Architecture and graduated from City and Regional Planning Department. A city is something alive, the place where life keeps going on and being handed from generation to generation with evolution. A city planner has to gain analytic skills; learn to design spaces for all needs of a community with aesthetic concerns, regarding their mutual relationships, considering social, historical, environmental and economical aspects.
+
+During my education and after establishing my own planning office, I continued my training in painting and worked with several famous painters, who revealed that my first and the most important master was my grandfather. I had practised city planning in various parts of Anatolia, where historical heritage dates back to the Palaeolithic ages, homeland of human civilization and cradle of numerous cultures for more than a decade. Designing and deciding the future of the cities I had always been in touch with various cultures, their art and history. With these encounters, I have realized that fulfilling my soul is more important than the material world. Being a divorced, single mother I asked permission from my children to close up my well working, prestigious planning office and return to my true passion, painting. My son and my daughter supported.
+
+Then one day my way crossed with marbling, which is a complicated process and it is not known that where, how and by whom it was discovered. When I looked back upon this nearly forgotten ancient art of painting I wanted to give a contemporary interpretation to our children as their heritage. In my opinion, marbling is a magical technique which is underestimated as a craft by narrow minded people. I can paint on the surface of the water, put lots of colours side by side, crisp and bright, full of movement. Working on the water is like working in space, it is a substance of diverse sensitivity and when it combines with colours, it jolts your imagination; allows emotional intensity for the artist during the creation phase and later for the viewer. I have spent much of the last twenty years, researching and developing this technique with modern materials of our era and brought it to canvas. My aim is to take this world heritage out of its “craft etiquette and show its artistic potential giving it a well deserved new soul.
+
+Marbling resembles me the life on earth. When I am sprinkling the colour drops on water, I think about the generations passed by or will come. The sizes and the colours of the droplets have a wide variety. Elder ones step aside with the presence of newcomers. All remain united but none loose identity, neither destroy nor ignore each other. They always create unique compositions due to their forms and densities. I ask myself: As human beings why we cannot live in a world like this?
+
+Then I continue the detailed construction with my oil coloured brush, thinking about the cycles in nature, how the living and non-living things within the ecosystem interact with each other to renew itself. I ask myself: As ‘developed’ societies, do we have the ability to interact within ourselves for our collective benefits; and as the current occupants, are we keen enough to keep our natural sources like this?
+
+I keep painting, thinking about the development criteria of our era, which we define only by economic terms like “gross domestic product”, “income per capita”, “level of industrialization”, etc. There is also a “human development index” mostly depending on economic standards of living and education. I know education is essential for the development of humanity but again I ask myself: Are we teaching our children how they will follow their instincts to establish their own personality, or are we training them to be workhorses of economy?
+
+I remember a quote from the great scientist Albert Einstein, who said “The intuitive mind is a sacred gift and the rational mind is a faithful servant. We have created a society that honours the servant and has forgotten the gift.”
+
+If art is a universal language and have risen with the civilizations throughout our history, today I hold my brush and scream with my canvas to everybody: “Wake up, break your vicious circle and create your own destiny, we are loosing humanity!”
+
+## Technique
+
+Itir Orcun paints since her early childhood. In her paintings, the modern interpretation of the ancient technique of marbling, which she developed, and her brush of oil color come together on canvas. Her creating phase starts on the surface of water, which gives emotional intensity to the artist. Then she continues with distinctive lines, which comes from her architectural background. The unification of warmth, softness and depth of water with crisp, bright colors and her brush patterns reflects a movement and energy to her abstract paintings.
+
+Marbling is an ancient painting technique, which is currently regarded as a craft without any significant improvements over the last centuries. However, it is just another painting technique, yielding crisp and bright colours which do not mix together.
+
+The artist uses this technique together with other techniques in contemporary abstract paintings transferred on non-traditional media such as canvas, wood, glass, etc.
+
+Since professional marbling paints are not available on the market, the artist has carried out extensive research on colour chemistry together with chemist Vitali Mesulam (M.Sc. in Chemistry), in order to resolve aging and ultra-violet durability issues and to find out the correct binder agent. the artist hereby wishes to thank Mr. Vitali Mesulam for his precious help and efforts.
+
+The artist prepares her own paints using agents and professional paints from the same manufacturer of other substances used, such as oil colours and varnishes.
+
+## Solo exhibitions
+
+- 1961: American Association, Ankara, Turkey
+- 1996: Ilhan Art Gallery, Ankara, Turkey
+- 1999: Embassy of the Republic of Turkey, Tehran, Iran
+- 1999: Ministry of Culture, State Art Gallery, Ankara, Turkey
+- 2000: Seyhoun Art Gallery, Tehran, Iran
+- 2001: Ilhan Art Gallery, Ankara, Turkey
+- 2011: Atelier Gustave, Paris 14e, France
+- 2012: artMagna, Brussels, Belgium
+- 2013: Galerie Lise Cormery, Paris 5e, France
+- 2015: Galerie Lise Cormery, Paris 5e, France
+- 2017: Art Thema Gallery, Brussels, Belgium
+
+## Group and collaborative exhibitions
+
+- 1964: Sanat Sevenler, Ankara, Turkey
+- 1997: JCI International Art Project, Ankara, Turkey
+- 1997: TEMA Foundation, Ankara, Turkey
+- 1997: International School, Copenhagen, Denmark
+- 1998: JCI International Art Project, Ankara, Turkey
+- 1998: 3rd Angora Art Festival, Ankara, Turkey
+- 1998: Rahmi Pehlivanlı Plastic Arts & Culture Foundation, Ankara, Turkey
+- 1999: JCI International Art Project, Ankara, Turkey
+- 1999: um:ag, Uğur Mumcu Investigative Journalism Foundation, Ankara, Turkey
+- 1999: METU Mustafa Parlar Foundation, Ankara, Turkey
+- 2000: Metropolitan Municipality of Ankara, Turkey
+- 2005: Biennial Grameen, Ankara, Turkey
+- 2011: Galerie Arcima, Place aux Artistes, Paris 5e, France
+- 2012: Galerie Artitude, Paris 15e, France
+- 2012: L’art Majeur, Maulette, France
+- 2012: artMagna, Brussels, Belgium
+- 2013: Affordable Art Fair, Brussels, Belgium
+- 2019: Artistica, Brussels, Belgium
+
+## Paintings
+
+- [Rainbow 1, 60 × 60 cm](https://itir.net/images/rainbow-1.webp): violet, green and orange
+- [Rainbow 2, 60 × 60 cm](https://itir.net/images/rainbow-2.webp): deep blue with yellow and orange
+- [Rainbow 3, 60 × 60 cm](https://itir.net/images/rainbow-3.webp): turquoise with white blades
+- [Rainbow 4, 60 × 60 cm](https://itir.net/images/rainbow-4.webp): green with a red blade
+- [Rainbow 5, 60 × 60 cm](https://itir.net/images/rainbow-5.webp): golden yellow with a violet sphere
+- [Rainbow 6, 60 × 60 cm](https://itir.net/images/rainbow-6.webp): orange with a long blue blade
+- [Rainbow 7, 60 × 60 cm](https://itir.net/images/rainbow-7.webp): pink with a turquoise blade
+- [Untitled, 80 × 70 cm](https://itir.net/images/blue-orbit.webp): Blue ellipses orbiting a pale, translucent sphere, scattered with small orange and green cells
+- [Untitled](https://itir.net/images/red-spiral.webp): Crimson petals and stones wound into a tight spiral around a pale centre
+- [Untitled](https://itir.net/images/violet-vortex.webp): Violet-blue bands of water swirling around flames of orange and white
+- [Untitled, 70 × 70 cm, 2010 onwards](https://itir.net/images/blue-sails.webp): Turquoise blades rising like sails or leaves from one corner, over blue and orange cells
+- [Untitled](https://itir.net/images/red-garden.webp): Deep red spiral crossed by white horizontal streaks, with green growing at its heart
+- [Untitled, 70 × 80 cm, 2010 onwards](https://itir.net/images/moonlit-current.webp): White sphere touched with red, carried in concentric teal currents
+- [Untitled, 130 × 100 cm, 2010 onwards](https://itir.net/images/many-coloured-wheel.webp): A wheel of blue, orange and green fragments turning around a small dark centre
+- [Untitled](https://itir.net/images/coral-diptych.webp): Coral diptych: two whirlpools, one red and one green, flowing into each other across the join
+- [Untitled, 70 × 70 cm](https://itir.net/images/spiral-garden.webp): Violet, green and orange cells spinning in rings around a bright green core
+- [Untitled, 60 × 70 cm](https://itir.net/images/white-sun.webp): White disc with a red heart, ringed by concentric blue and green cells
+- [Untitled](https://itir.net/images/grey-tide.webp): Grey and ochre whirlpool with a glowing pale centre, under a mauve wave
+- [Untitled, 70 × 70 cm](https://itir.net/images/blue-thicket.webp): Dense dark-blue ellipses with a red blade and scattered yellow and green leaves
+- [Untitled, 130 × 130 cm, 2000–2010](https://itir.net/images/blue-whirlpool.webp): Deep blue whirlpool with threads of pale green light at its centre
+- [Untitled, 80 × 70 cm](https://itir.net/images/rose-ellipse.webp): Rose and brown cells crossed by fine ellipses, a green sail at the centre
+- [Untitled, 70 × 70 cm, 2000–2010](https://itir.net/images/blue-nest.webp): Pale blue currents wrapped around a tangled green nest
+- [Untitled, 70 × 70 cm](https://itir.net/images/plum-orbit.webp): Plum-coloured whirlpool with one white and one yellow blade
+- [Untitled, 70 × 70 cm](https://itir.net/images/violet-horizon.webp): A sharp green curve rising over a dark violet field, under a misty mauve sky
+- [Untitled, 70 × 70 cm](https://itir.net/images/dark-fan.webp): White and grey blades opening like a fan over dark brown cells
+
+## Film
+
+- [Oil Colour over Marbling on Canvas](https://www.youtube.com/watch?v=FXbrgTE8jEY)
